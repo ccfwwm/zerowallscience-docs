@@ -34,7 +34,7 @@
     "mammoth": "^1.11.0",
     "pg": "^8.22.0",
     "quickjs-emscripten": "^0.32.0",
-    "sanitize-html": "^2.17.5",
+    "sanitize-html": "^2.19.0",
     "sharp": "^0.33.5",
     "sqlite-vec": "^0.1.9",
     "undici": "6.28.1",
@@ -54,7 +54,7 @@
     "@types/jsonwebtoken": "^9.0.10",
     "@types/node": "^22.10.5",
     "@types/pg": "^8.20.0",
-    "@types/sanitize-html": "^2.16.1",
+    "@types/sanitize-html": "^2.16.2",
     "@types/uuid": "^10.0.0",
     "tsx": "^4.19.2",
     "typescript": "^5.7.3"
